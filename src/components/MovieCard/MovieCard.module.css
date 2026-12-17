@@ -1,0 +1,30 @@
+.card { background: var(--ow-color-surface-glass); backdrop-filter: blur(var(--ow-glass-blur)); border: 1px solid var(--ow-color-border-glass); border-radius: var(--ow-radius-xl); box-shadow: var(--ow-shadow-sm); color: var(--ow-color-text); display: flex; flex-direction: column; font-family: var(--ow-font-body); min-width: 0; overflow: hidden; position: relative; transition: border-color var(--ow-transition-standard), box-shadow var(--ow-transition-standard), transform var(--ow-transition-standard); }
+.card:hover { box-shadow: var(--ow-shadow-md); transform: translateY(-2px); }
+.selected { border-color: var(--ow-color-primary); box-shadow: var(--ow-glow-md); }
+.main { background: transparent; border: 0; color: inherit; cursor: pointer; display: flex; flex-direction: column; padding: 0; text-align: left; width: 100%; }
+.main:focus-visible { outline: 0.2rem solid var(--ow-color-focus); outline-offset: -0.3rem; }
+.posterWrap { aspect-ratio: 2 / 3; background: var(--ow-color-surface-muted); display: block; overflow: hidden; position: relative; width: 100%; }
+.posterWrap::after { background: linear-gradient(180deg, transparent 55%, rgb(20 13 36 / 0.62)); content: ''; inset: 0; pointer-events: none; position: absolute; }
+.poster { display: block; height: 100%; object-fit: cover; transition: transform var(--ow-transition-slow); width: 100%; }
+.posterFallback { align-items: center; background: var(--ow-gradient-primary); color: var(--ow-color-primary-contrast); display: flex; font-family: var(--ow-font-display); font-size: var(--ow-font-size-2xl); height: 100%; justify-content: center; width: 100%; }
+.card:hover .poster { transform: scale(1.03); }
+.body { display: flex; flex-direction: column; gap: var(--ow-space-2); padding: var(--ow-space-4); }
+.heading { align-items: flex-start; display: flex; gap: var(--ow-space-2); justify-content: space-between; }
+.title { font-family: var(--ow-font-display); font-size: var(--ow-font-size-md); font-weight: var(--ow-font-weight-semibold); line-height: 1.3; }
+.rating { color: var(--ow-color-warning); font-size: var(--ow-font-size-sm); white-space: nowrap; }
+.meta, .description { color: var(--ow-color-text-muted); font-size: var(--ow-font-size-sm); }
+.description { line-height: 1.45; }
+.actions { align-items: center; display: flex; gap: var(--ow-space-2); justify-content: space-between; padding: 0 var(--ow-space-4) var(--ow-space-4); }
+.action, .details { background: transparent; border: 0; color: var(--ow-color-primary); cursor: pointer; font-weight: var(--ow-font-weight-semibold); }
+.action { border-radius: var(--ow-radius-full); font-size: 1.35rem; height: 2.25rem; line-height: 1; width: 2.25rem; }
+.action:hover, .details:hover { text-decoration: underline; }
+.liked { color: var(--ow-color-danger); }
+.compact { border-radius: var(--ow-radius-lg); flex-direction: row; }
+.compact .main { flex-direction: row; }
+.compact .posterWrap { aspect-ratio: 1; width: 7rem; }
+.compact .body { justify-content: center; }
+.featured .title { font-size: var(--ow-font-size-lg); }
+.loading { opacity: 0.65; pointer-events: none; }
+
+@media (min-width: 640px) { .card { max-width: 18rem; } .compact { max-width: 32rem; } }
+@media (prefers-reduced-motion: reduce) { .card, .poster { transition: none; } }

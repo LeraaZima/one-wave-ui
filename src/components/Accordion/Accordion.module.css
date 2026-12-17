@@ -1,0 +1,14 @@
+.accordion { border-bottom: 1px solid var(--ow-color-border-glass); color: var(--ow-color-text); width: 100%; }
+.glass { background: var(--ow-color-surface-glass); backdrop-filter: blur(var(--ow-glass-blur)); border: 1px solid var(--ow-color-border-glass); border-radius: var(--ow-radius-lg); overflow: hidden; }
+.trigger { align-items: center; background: transparent; border: 0; color: inherit; cursor: pointer; display: flex; font-family: var(--ow-font-body); font-size: var(--ow-font-size-md); font-weight: var(--ow-font-weight-semibold); gap: var(--ow-space-4); justify-content: space-between; min-height: 3.5rem; padding: var(--ow-space-4) 0; text-align: left; width: 100%; }
+.glass .trigger { padding: var(--ow-space-4) var(--ow-space-5); }
+.trigger:disabled { cursor: not-allowed; opacity: 0.5; }
+.trigger:focus-visible { outline: 0.2rem solid var(--ow-color-focus); outline-offset: -0.15rem; }
+.chevron { color: var(--ow-color-primary); font-size: 1.25rem; transition: transform var(--ow-transition-standard); }
+.rotated { transform: rotate(180deg); }
+.content { color: var(--ow-color-text-muted); font-family: var(--ow-font-body); font-size: var(--ow-font-size-sm); overflow: hidden; }
+.contentOpen { animation: reveal var(--ow-transition-standard); }
+.contentInner { padding: 0 0 var(--ow-space-5); }
+.glass .contentInner { padding: 0 var(--ow-space-5) var(--ow-space-5); }
+@keyframes reveal { from { opacity: 0; transform: translateY(-0.25rem); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { .contentOpen { animation: none; } .chevron { transition: none; } }

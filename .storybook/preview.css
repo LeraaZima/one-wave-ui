@@ -1,0 +1,19 @@
+.ow-storybook-theme {
+  background: var(--ow-color-background) var(--ow-gradient-background);
+  color: var(--ow-color-text);
+  font-family: var(--ow-font-body);
+  min-height: 100%;
+  padding: var(--ow-space-4);
+  transition: background var(--ow-transition-standard), color var(--ow-transition-standard);
+}
+
+.ow-storybook-theme h1,
+.ow-storybook-theme h2,
+.ow-storybook-theme h3,
+.ow-storybook-theme h4 {
+  font-family: var(--ow-font-display);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ow-storybook-theme { transition: none; }
+}

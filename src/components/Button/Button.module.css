@@ -1,0 +1,33 @@
+.button {
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: var(--ow-radius-pill);
+  cursor: pointer;
+  display: inline-flex;
+  font-family: var(--ow-font-body);
+  font-weight: var(--ow-font-weight-semibold);
+  gap: var(--ow-space-2);
+  justify-content: center;
+  line-height: 1;
+  min-width: 7rem;
+  transition: background var(--ow-transition-standard), border-color var(--ow-transition-standard), box-shadow var(--ow-transition-standard), transform var(--ow-transition-fast);
+}
+
+.button:hover:not(:disabled) { box-shadow: var(--ow-glow-sm); transform: translateY(-1px); }
+.button:active:not(:disabled) { transform: translateY(0); }
+.button:disabled { cursor: not-allowed; opacity: 0.52; }
+.button:focus-visible { box-shadow: 0 0 0 0.2rem var(--ow-color-background), 0 0 0 0.35rem var(--ow-color-focus); outline: none; }
+.sm { font-size: var(--ow-font-size-sm); min-height: 2.25rem; padding: 0 var(--ow-space-4); }
+.md { font-size: var(--ow-font-size-md); min-height: 2.75rem; padding: 0 var(--ow-space-5); }
+.lg { font-size: var(--ow-font-size-lg); min-height: 3.25rem; padding: 0 var(--ow-space-6); }
+.fullWidth { width: 100%; }
+.primary { background: var(--ow-gradient-primary); color: var(--ow-color-primary-contrast); }
+.secondary { background: var(--ow-color-surface-muted); border-color: var(--ow-color-border); color: var(--ow-color-text); }
+.ghost { background: transparent; color: var(--ow-color-ghost); }
+.glass { background: var(--ow-color-surface-glass); backdrop-filter: blur(var(--ow-glass-blur)); border-color: var(--ow-color-border-glass); color: var(--ow-color-text); }
+.danger { background: var(--ow-color-danger); color: var(--ow-color-white); }
+.spinner { animation: spin 0.8s linear infinite; border: 0.14rem solid currentColor; border-right-color: transparent; border-radius: var(--ow-radius-full); height: 1em; width: 1em; }
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) { .button:hover:not(:disabled) { transform: none; } .spinner { animation: none; } }
