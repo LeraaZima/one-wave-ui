@@ -90,4 +90,9 @@ npm login
 npm publish --access public
 ```
 
-Лендинг на следующем этапе будет подключать опубликованный пакет как обычную NPM-зависимость.
+Лендинг использует опубликованный пакет one-wave-ui@0.1.1.
+
+## Демонстрационный лендинг
+
+- Сайт: https://one-wave-landing-p3yj.vercel.app/
+- GitHub: https://github.com/LeraaZima/one-wave-landing
