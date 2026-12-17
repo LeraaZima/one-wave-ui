@@ -37,6 +37,7 @@
   --ow-color-primary-active: var(--ow-color-purple-200);
   --ow-color-primary-contrast: #ffffff;
   --ow-gradient-primary: linear-gradient(135deg, var(--ow-color-purple-600), var(--ow-color-purple-800));
+  --ow-color-warning: #e5ad51;
   --ow-color-ghost: var(--ow-color-purple-200);
   --ow-color-focus: var(--ow-color-purple-300);
   --ow-color-overlay: rgb(8 5 18 / 0.7);
@@ -63,6 +64,7 @@
     --ow-color-primary-active: var(--ow-color-purple-200);
     --ow-color-primary-contrast: #ffffff;
     --ow-gradient-primary: linear-gradient(135deg, var(--ow-color-purple-600), var(--ow-color-purple-800));
+    --ow-color-warning: #e5ad51;
     --ow-color-ghost: var(--ow-color-purple-200);
     --ow-color-focus: var(--ow-color-purple-300);
     --ow-color-overlay: rgb(8 5 18 / 0.7);

@@ -2,6 +2,12 @@
 
 Библиотека UI-компонентов для учебного проекта «На одной волне». Проект подготовлен на React, TypeScript и Vite.
 
+Опубликованные ресурсы:
+
+- GitHub: https://github.com/LeraaZima/one-wave-ui
+- Storybook: https://one-wave-ui.vercel.app/
+- NPM: https://www.npmjs.com/package/one-wave-ui
+
 ## Запуск
 
 ```bash

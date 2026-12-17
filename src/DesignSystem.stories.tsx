@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { Accordion, Button, Checkbox, Input, MovieCard } from './index'
+import demoPoster from './assets/movie-poster.svg'
 
 const meta = { title: 'Design System/Overview', parameters: { layout: 'fullscreen' }, tags: ['autodocs'] } satisfies Meta
 export default meta
@@ -22,7 +23,7 @@ export const Overview: Story = {
         <div><h2>Controls</h2><div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}><Button>Primary</Button><Button variant="glass">Glass</Button><Checkbox label="На одной волне" defaultChecked /></div><Input label="Поиск" placeholder="Найти фильм" fullWidth /></div>
       </section>
       <section style={{ marginTop: '3rem', maxWidth: '40rem' }}><h2>Patterns</h2><Accordion title="Почему glassmorphism умеренный?" defaultOpen variant="glass">Прозрачность помогает создать атмосферу, но контраст текста и фокус-состояния остаются приоритетом.</Accordion></section>
-      <section style={{ marginTop: '3rem', maxWidth: '18rem' }}><MovieCard title="Design system" poster="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=80" year="2026" genres={['UI', 'system']} rating="∞" /></section>
+      <section style={{ marginTop: '3rem', maxWidth: '18rem' }}><MovieCard title="Design system" poster={demoPoster} year="2026" genres={['UI', 'system']} rating="∞" /></section>
     </main>
   ),
 }

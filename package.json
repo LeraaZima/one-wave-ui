@@ -1,7 +1,7 @@
 {
   "name": "one-wave-ui",
   "private": false,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "type": "module",
   "files": [
@@ -35,7 +35,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "test:e2e": "playwright test",
-    "storybook": "storybook dev -p 6006",
+    "storybook": "storybook dev -p 6006 --initial-path=/docs/design-system-overview--docs",
     "build-storybook": "storybook build",
     "lint": "oxlint src .storybook e2e vite.config.ts vitest.config.ts playwright.config.ts",
     "preview": "vite preview"
@@ -47,6 +47,7 @@
   "devDependencies": {
     "@playwright/test": "^1.66.0",
     "@storybook/addon-a11y": "^11.0.7",
+    "@storybook/addon-docs": "^11.0.7",
     "@storybook/react-vite": "^11.0.7",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
@@ -67,5 +68,9 @@
     "vite": "^8.4.3",
     "vite-plugin-dts": "^5.1.2",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/manrope": "^5.3.2",
+    "@fontsource/unbounded": "^5.3.1"
   }
 }

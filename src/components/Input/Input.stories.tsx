@@ -14,7 +14,7 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 export const Default: Story = { play: async ({ canvasElement }) => { const canvas = within(canvasElement); const input = canvas.getByRole('textbox'); await userEvent.type(input, 'Интерстеллар'); expect(input).toHaveValue('Интерстеллар') } }
-export const Error: Story = { args: { error: 'Введите название фильма', value: '' } }
+export const Error: Story = { args: { error: 'Введите название фильма', defaultValue: '' } }
 export const WithHelper: Story = { args: { helperText: 'Минимум 2 символа' } }
-export const Disabled: Story = { args: { disabled: true, value: 'Недоступное поле' } }
+export const Disabled: Story = { args: { disabled: true, defaultValue: 'Недоступное поле' } }
 export const Search: Story = { args: { type: 'search', label: 'Поиск', placeholder: 'Найти фильм' } }

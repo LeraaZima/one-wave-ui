@@ -1,5 +1,6 @@
 import './styles/tokens.css'
 import './styles/themes.css'
+import './styles/fonts.css'
 
 export { Accordion } from './components/Accordion'
 export type { AccordionProps, AccordionVariant } from './components/Accordion'
